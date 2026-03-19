@@ -1,0 +1,21 @@
+{
+  "name": "Gym-Buddy",
+  "short_name": "Gym-Buddy",
+  "description": "Your ultimate workout companion.",
+  "start_url": "/index.html",
+  "display": "standalone",
+  "background_color": "#121212",
+  "theme_color": "#bb86fc",
+  "icons": [
+    {
+      "src": "https://cdn.jsdelivr.net/gh/google/material-design-icons@4.0.0/png/action/fitness_center/materialicons/192dp/1x/baseline_fitness_center_black_192dp.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "https://cdn.jsdelivr.net/gh/google/material-design-icons@4.0.0/png/action/fitness_center/materialicons/512dp/1x/baseline_fitness_center_black_512dp.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}

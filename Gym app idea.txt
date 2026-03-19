@@ -1,0 +1,27 @@
+Gym app idea :
+
+Suppose a person went to gym 
+
+Before gym - lets assume I am following Push Pull Legs workout 
+for this I want an application in which 
+
+	* I can input and edit  Name of the exercise - which I planning to do .. Basically I want to enter a list of exercise which I am planning to do before going to gym and also the kind of equipment(s) i'll be using. 
+
+Once i enter all the exercise name , no of sets I am now good to go
+
+Now when I entered the gym 2 things are very important 
+
+What I want to do is - once I finish my first set of my exercise I want to enter 2 parameters
+	* what is the weight I performed ( give one option for bodyweight as well )
+	* how many reps I performed 
+once I enter the weight and rep count then I want a 2 min timer must  start during the workout ( it would be great if I can edit how many minute exactly I want to wait till next set ) 
+
+the same process have to be repeated till i finish my workout 
+once I finish my workout - result of the day should be there in which all the exercises which I did- was there 
+
+this data of my first day is stored in local  and when I repeat my push, pull, leg workout after 4 days ( one day rest included) 
+- so after completed the same exercise routine - I want the app to show my progression in percentage(analytics as well for visual appeal) - like where I did the improvement from the past workout. Also push me to do more.
+
+( it would be great if the app can suggest the improvement by its own- this is good but not required as such ) 
+Tech stack : HTML, CSS,JS, storage will be local, it will be a PWA . super smooth easy navigation throughout the app, it will be good if it is multi page.
+Must look like a professional app, not like a typical vibecoded one. Professional UI which makes the gym buddies pumped up.
